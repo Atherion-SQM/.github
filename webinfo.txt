@@ -1,0 +1,344 @@
+SANTIAGO QUINTANA MORENO
+Master Brand System for Website Copy (TXT)
+
+==========
+ IDENTITY
+==========
+
+Name
+Santiago Quintana Moreno
+
+Role
+Software engineer in training and technical builder. I work at the intersection of product engineering, systems thinking, and brand-first digital experiences.
+
+Positioning
+I design and build reliable software and polished digital systems for people and teams who want outcomes, not chaos. My work blends engineering discipline with taste: clear structure, measurable performance, and a coherent aesthetic.
+
+What I provide
+Web engineering and product delivery
+Technical strategy and systems architecture
+Brand-aligned design systems and content structure
+Long-term maintainability and documentation
+A multi-brand ecosystem that separates services, content, and storytelling while sharing a single standard of quality
+
+Core principles
+Clarity over clutter
+Systems over improvisation
+Design that serves function
+Documentation as a product feature
+Consistency as a trust signal
+Craft, pace, and reliability
+
+Primary audiences
+Founders and small teams launching a product or service
+Students and professionals building a credible portfolio presence
+Organizations needing dependable web systems and internal dashboards
+Creative projects that need worldbuilding-level coherence
+
+===================
+THE BRAND UNIVERSE
+===================
+
+Overview
+This site is the home of a master brand with three distinct sub-brands. Each sub-brand has a clear purpose, voice, and output, but all share the same standards: high craft, clean delivery, and attention to detail.
+
+Master Brand: Santiago Quintana Moreno
+Umbrella identity that communicates who I am, how I think, and what I build.
+It acts as the central hub linking three operational sub-brands:
+
+Atherion Systems
+Web engineering studio and product build service.
+
+Vantarion
+Content and media studio focused on systems, technology, and aesthetic storytelling around engineering.
+
+Lumenforge
+Creative writing and narrative design imprint for fiction, story worlds, and long-form storytelling projects.
+
+=======================
+ATHERION SYSTEMS
+Web Engineering Studio
+======================
+
+One-line definition
+Atherion Systems is my engineering studio for building modern websites and web products with a brand-first design system and production-grade implementation.
+
+What Atherion does
+Atherion exists to deliver sites and web systems that are fast, consistent, and easy to maintain. It focuses on execution quality: clean structure, careful UI, and a deployable workflow.
+
+Primary services
+Website builds and rebuilds
+Portfolio and personal brand sites
+Landing pages for products and startups
+Multi-page company websites
+Booking, forms, lead capture, and email integrations
+Performance and SEO foundations
+Deployment and analytics
+Documentation and handoff
+
+Typical tech stack
+Frontend: React, Vite, TypeScript
+Styling: Tailwind CSS
+Animation: Framer Motion
+Icons: lucide-react
+Forms: EmailJS or equivalent workflow
+Deployment: Vercel or Netlify
+Domain and DNS: Cloudflare or registrar-managed
+Optional backend: Node.js (Express), serverless functions, or managed services depending on needs
+
+Deliverables you can expect
+Information architecture and page map
+Design direction and visual system
+Responsive build across devices
+Accessibility and usability baseline
+Performance basics (fast load, optimized assets)
+SEO essentials (metadata, sitemap, indexability)
+Analytics integration (if requested)
+Deployment configured and delivered
+Documentation for editing and maintaining the site
+
+How an engagement usually works
+
+1. Discovery and scope definition
+2. Content and structure planning
+3. Visual direction and component system
+4. Build and implementation
+5. QA and performance pass
+6. Launch and handoff
+7. Optional maintenance
+
+Atherion pricing and tiers
+Note: Pricing depends on scope, timelines, and complexity. The tiers below are reference packages designed to make buying simple. Final quotes are confirmed after scope definition.
+
+Tier 1: Launch Page
+Best for: a single focused page to validate an idea, capture leads, or present a personal profile.
+
+Includes
+One-page website (sections such as Hero, About, Services, Social proof, Contact)
+Responsive design and implementation
+Basic animation (light, tasteful motion)
+Contact form integration
+Deployment (Vercel or Netlify)
+Basic SEO metadata
+
+Does not include
+Multi-language setup
+Custom backend features
+Complex CMS workflows
+Copywriting from scratch (can be added)
+
+Price range
+MXN 8,000 to 18,000
+
+Timeline
+1 to 2 weeks, depending on content readiness
+
+Tier 2: Portfolio Pro
+Best for: a student or professional portfolio that looks credible and feels premium.
+
+Includes
+3 to 6 pages (Home, About, Projects, Experience, Contact, optional Blog index)
+Project case study template
+Reusable component system for consistency
+Responsive design and implementation
+Basic animations and transitions
+Contact form and EmailJS setup
+Deployment and domain connection support
+SEO basics
+
+Add-ons commonly paired
+Multi-language setup
+Resume PDF section
+Calendly/booking embed
+Analytics dashboard
+
+Price range
+MXN 18,000 to 40,000
+
+Timeline
+2 to 4 weeks
+
+Tier 3: Business Website
+Best for: small businesses, labs, studios, teams, and organizations that need a polished multi-page presence.
+
+Includes
+5 to 10 pages
+Service pages with conversion structure
+FAQ, testimonials, and trust architecture
+Lead capture forms and routing
+On-page SEO structure (titles, headings, metadata patterns)
+Performance optimization pass
+Deployment and launch support
+Documentation for edits and updates
+
+Optional add-ons
+Blog or articles system
+Multi-language setup
+Integration with CRM or email marketing tools
+Booking and payments (lightweight approach)
+
+Price range
+MXN 40,000 to 95,000
+
+Timeline
+4 to 8 weeks
+
+Tier 4: Product Website Plus
+Best for: startups and product teams needing a site plus interactive features.
+
+Includes
+Everything in Business Website, plus
+Interactive UI components (pricing calculators, dynamic sections, gated content)
+Basic backend or serverless functionality (if required)
+Authentication-light features (depending on needs)
+Improved analytics instrumentation
+Stronger performance budgets and QA
+
+Price range
+MXN 95,000 to 180,000
+
+Timeline
+6 to 10 weeks
+
+Tier 5: Custom Build and Systems
+Best for: complex builds, internal dashboards, data-driven sites, or apps that need deeper architecture.
+
+Includes
+Custom architecture and roadmap
+Front and backend implementation
+Database and integrations (as needed)
+Admin tools and internal workflows (as needed)
+Documentation and maintainability plan
+Testing and quality strategy
+Deployment pipeline
+
+Price range
+MXN 180,000+
+Quoted based on scope
+
+Maintenance and support options
+If you want ongoing support after launch, Atherion offers maintenance subscriptions.
+
+Maintenance Lite
+Best for: small updates and monitoring
+Includes: minor content edits, dependency updates, uptime checks
+MXN 1,500 to 3,500 per month
+
+Maintenance Standard
+Best for: regular updates and iterative improvement
+Includes: monthly update block, bugfix priority, performance checks
+MXN 4,000 to 9,000 per month
+
+Maintenance Studio
+Best for: active projects with continuous improvement
+Includes: dedicated monthly development time, roadmap execution
+MXN 10,000+ per month
+
+Add-ons menu (common extras)
+Multi-language support (EN, ES, DE, KR): MXN 6,000 to 25,000 depending on number of pages and translation readiness
+Copy structure and rewrite (not full copywriting): MXN 3,000 to 15,000
+Brand mini-kit (typography, spacing, color tokens): MXN 5,000 to 20,000
+Blog system: MXN 10,000 to 35,000
+Advanced SEO pass: MXN 6,000 to 18,000
+Custom illustrations or assets: quoted
+Backend integrations: quoted
+
+What makes Atherion different
+Engineering-grade implementation, not template glue
+A system that stays consistent as it grows
+A focus on maintainability, not just launch day
+Tasteful motion and strong structure instead of visual noise
+Clean handoff documentation so the site is actually usable after delivery
+
+======================================================================
+VANTARION
+Content and Media Studio
+========================
+
+One-line definition
+Vantarion is my content and media studio focused on engineering, systems, and modern technical culture.
+
+What Vantarion is
+Vantarion is where I publish and package ideas. It’s the outward-facing layer of how I think: practical engineering, product thinking, workflow culture, and deep dives into building things.
+
+Core themes
+Software engineering and clean architecture
+Systems thinking and operational clarity
+Tooling, workflows, and developer culture
+Robotics-adjacent engineering and telemetry mindset
+UI taste and technical aesthetics
+Lessons from building real projects
+
+Content formats
+Articles and essays
+Technical explainers and guides
+Project breakdowns and postmortems
+Design systems and UI critiques
+Short-form notes and structured frameworks
+Occasional media series focused on engineering taste and discipline
+
+Who Vantarion is for
+Builders who want clarity and structure
+Students who want real-world standards
+Small teams that need a better way of working
+Anyone who values technical craft and coherent systems
+
+What Vantarion provides on the website
+A library of posts and guides
+Project narratives that show process and standards
+A public demonstration of how I build, document, and ship
+A resource hub that supports Atherion clients and the broader community
+
+======================================================================
+LUMENFORGE
+Creative Writing and Narrative Design
+=====================================
+
+One-line definition
+Lumenforge is my storytelling imprint: fiction, narrative design, and worldbuilding with an engineering mindset and cinematic taste.
+
+What Lumenforge is
+Lumenforge is where my creative work lives, separate from service work. It’s built for long-form narratives, character-driven stories, and crafted worlds. The writing carries a distinct signature: emotional precision, structure, and a sense of scale.
+
+Core themes
+Love, resilience, redemption, and hope
+Ambition and emotion in tension
+Identity, transformation, and the cost of becoming
+Human connection as the engine of meaning
+Time as a motif: memory, pacing, and consequence
+
+Outputs
+Fiction projects and serialized writing
+Novel development and excerpts
+Story world documentation and lore
+Character studies and scene architecture
+Film-inspired narrative concepts and pitch-style summaries
+
+Lumenforge on the website
+Project pages for each story universe
+Synopses and canonical notes
+Selected excerpts and scene fragments
+A reading roadmap for followers
+A portfolio of narrative design skills
+
+======================================================================
+HOW THE BRANDS WORK TOGETHER
+============================
+
+Santiago Quintana Moreno
+The identity hub. It tells the unified story: I build systems, I communicate ideas, and I create narratives.
+
+Atherion Systems
+The studio that takes on client work and ships websites and products.
+
+Vantarion
+The public layer of thinking, teaching, and documenting. It supports credibility and community.
+
+Lumenforge
+The creative imprint. It showcases depth, emotional range, and long-form craft.
+
+This separation keeps each channel clean
+Clients get a focused studio
+Readers get a coherent content library
+Creative followers get a dedicated storytelling home
+The master brand ties them together under one standard
